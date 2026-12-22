@@ -43,7 +43,7 @@ export default function App() {
     return {
       id: "usr-free-101",
       name: "Alex Rivera",
-      email: "freeuser@securedish.org",
+      email: "freeuser@amplefoodsecurity.org",
       role: "free",
       organization: "Smallholder Farmers Cooperative",
       joinedDate: "Jan 2026",
@@ -138,14 +138,14 @@ export default function App() {
               <Shield className="h-4 w-4" />
             </div>
             <span className="font-display text-sm font-bold tracking-tight text-charcoal">
-              Secure<span className="text-sage">Dish</span> — Sustainable Food Security & Permission Intelligence
+              Ample <span className="text-sage">Food Security</span> — Sustainability & Permission Intelligence
             </span>
           </div>
           <p className="text-[11px] text-charcoal-light/60 max-w-md mx-auto leading-relaxed">
             Free users enjoy full Dashboard access, the first 20 research publications, and foundational courses. Pro users unlock unlimited masterclasses, all 35+ publications, and the Gemini AI Sustainability Advisor.
           </p>
           <div className="text-[10px] text-charcoal-light/40 font-medium">
-            © {new Date().getFullYear()} SecureDish Consortium. Secure the future of food.
+            © {new Date().getFullYear()} Ample Food Security. Secure the future of food.
           </div>
         </div>
       </footer>

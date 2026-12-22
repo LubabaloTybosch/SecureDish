@@ -36,7 +36,7 @@ export default function ChatView({ userPlan, setUserPlan, currentUser }: ChatVie
     {
       id: "init-msg",
       sender: "ai",
-      content: "Hello! I am your Voice-Driven SecureDish AI Food Security Advisor.\n\nI support text and voice intelligence in 30+ languages. You can speak to me directly using the microphone or listen to my responses aloud. How can I assist you with sustainable development, risk intelligence, or agricultural policy today?",
+      content: "Hello! I am your Voice-Driven Ample Food Security AI Advisor.\n\nI support text and voice intelligence in 30+ languages. You can speak to me directly using the microphone or listen to my responses aloud. How can I assist you with sustainable development, risk intelligence, or agricultural policy today?",
       timestamp: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }),
     },
   ]);
@@ -119,7 +119,7 @@ export default function ChatView({ userPlan, setUserPlan, currentUser }: ChatVie
         } else if (queryLower.includes("supply") || queryLower.includes("logistics")) {
           replyText = `Food supply chain resilience (${voice.selectedLanguage.name}) relies heavily on cold chain logistics, multi-tier traceability, and supplier diversification. Implementing cold-storage facilities near regional transport hubs dramatically cuts spoilage losses.`;
         } else {
-          replyText = `SecureDish Voice Advisor (${voice.selectedLanguage.name}): I am ready to assist you. Ask me about sustainable crop management, regional trade bottlenecks, or climate adaptation strategies in any language!`;
+          replyText = `Ample Food Security Voice Advisor (${voice.selectedLanguage.name}): I am ready to assist you. Ask me about sustainable crop management, regional trade bottlenecks, or climate adaptation strategies in any language!`;
         }
       }
 
@@ -141,7 +141,7 @@ export default function ChatView({ userPlan, setUserPlan, currentUser }: ChatVie
     } catch (err) {
       console.error("Chat API Error, using fallback voice intelligence:", err);
       const queryLower = textToSend.toLowerCase();
-      let fallbackText = `SecureDish AI Food Security Advisor (${voice.selectedLanguage.name}): How can I assist you with agricultural risk intelligence or sustainable supply chain strategies today?`;
+      let fallbackText = `Ample Food Security AI Advisor (${voice.selectedLanguage.name}): How can I assist you with agricultural risk intelligence or sustainable supply chain strategies today?`;
       if (queryLower.includes("drought") || queryLower.includes("africa")) {
         fallbackText = "East Africa is currently facing elevated drought risk (Supply index: 52%, Trend: Down). Recommended strategies include:\n\n1. Cultivating drought-tolerant crops like sorghum, cassava, and millet.\n2. Implementing drip irrigation systems and soil mulching to conserve moisture.\n3. Creating local seed banks and buffer grain stockpiles.";
       }

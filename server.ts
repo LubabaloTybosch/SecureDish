@@ -7385,21 +7385,21 @@ app.get("/api/resources", (req, res) => {
       { id: "r19", title: "20. Conservation Tillage & Cover Crop Selection", description: "No-till planter maintenance, cover crop seed mixtures (legumes & radishes), and biomass accumulation.", type: "Manual", category: "Soil", author: "Grain SA" },
       
       // Resources 21 onwards (PRO Tier Exclusive)
-      { id: "r20", title: "21. Enterprise Agribusiness Financial Modeling (Pro Exclusive)", description: "Advanced Excel budget templates, cash flow projections, internal rate of return (IRR), and debt service ratios.", type: "Pro Template", category: "Agribusiness", author: "SecureDish Pro Institute" },
-      { id: "r21", title: "22. Commercial Swine Herd Breeding & Genetics (Pro Exclusive)", description: "Heterosis matrix, AI straw handling, sow parity management, and piglet mortality reduction blueprints.", type: "Pro Blueprint", category: "Livestock", author: "SecureDish Pro Institute" },
-      { id: "r22", title: "23. Satellite Remote Sensing for Crop Health (NDVI) (Pro Exclusive)", description: "GIS satellite image analysis, Sentinel-2 band ratios, and prescription fertilizer mapping guide.", type: "Pro Guide", category: "Technology", author: "SecureDish Pro Institute" },
-      { id: "r23", title: "24. Dairy Cattle Parlor Automation & Somatic Cell Counts (Pro Exclusive)", description: "Rotary parlor throughput optimization, mastitis early detection, and automated milk cooling systems.", type: "Pro Manual", category: "Livestock", author: "SecureDish Pro Institute" },
-      { id: "r24", title: "25. Climate Adaptation Sovereign Risk Insurance (Pro Exclusive)", description: "Parametric drought insurance policy structures and payout mechanisms for regional food reserve funds.", type: "Pro Paper", category: "Policy", author: "SecureDish Pro Institute" },
-      { id: "r25", title: "26. High-Tech Greenhouse Climate Controls (Pro Exclusive)", description: "Vapor pressure deficit (VPD) optimization, CO2 enrichment (1000ppm), and thermal curtain installation.", type: "Pro Guide", category: "Agriculture", author: "SecureDish Pro Institute" },
-      { id: "r26", title: "27. Permaculture Food Forest Guild Mapping (Pro Exclusive)", description: "7-layer canopy blueprints, nitrogen-fixing root systems, and perennial yield schedules.", type: "Pro Blueprint", category: "Agriculture", author: "SecureDish Pro Institute" },
-      { id: "r27", title: "28. Grain Silo Pest Fumigation & Moisture Safety (Pro Exclusive)", description: "Phosphine gas application, moisture monitoring (below 12.5%), and aflatoxin prevention standards.", type: "Pro Standard", category: "Safety", author: "SecureDish Pro Institute" },
-      { id: "r28", title: "29. Regional Food Logistics Optimization Models (Pro Exclusive)", description: "Linear programming algorithms for minimizing transportation fuel costs and truck turnaround times.", type: "Pro Paper", category: "Supply Chain", author: "SecureDish Pro Institute" },
-      { id: "r29", title: "30. Agroforestry Timber & Crop Intercropping (Pro Exclusive)", description: "Silvopasture layouts, acacia shade tree density, and soil carbon sequestration credit accounting.", type: "Pro Manual", category: "Climate", author: "SecureDish Pro Institute" },
-      { id: "r30", title: "31. Organic Fertilizer Composting & Biochar Blends (Pro Exclusive)", description: "Carbon-to-Nitrogen ratio (30:1) balancing, aerobic thermophilic turning, and biochar inoculation.", type: "Pro Guide", category: "Soil", author: "SecureDish Pro Institute" },
-      { id: "r31", title: "32. Agricultural Export Customs & Phytosanitary Certificates (Pro Exclusive)", description: "WTO SPS agreements, quarantine inspection checklists, and border post clearance procedures.", type: "Pro Guide", category: "Policy", author: "SecureDish Pro Institute" },
-      { id: "r32", title: "33. Sheep & Goat Feed Intake & Pasture Rotation (Pro Exclusive)", description: "Carrying capacity calculations (LSU), veld condition scoring, and camp resting cycles.", type: "Pro Manual", category: "Livestock", author: "SecureDish Pro Institute" },
-      { id: "r33", title: "34. Farm Worker Occupational Health & Safety Compliance (Pro Exclusive)", description: "OHSA audit checklists, PPE standards, pesticide handler medical screening, and emergency plans.", type: "Pro Toolkit", category: "Safety", author: "SecureDish Pro Institute" },
-      { id: "r34", title: "35. Renewable Solar PV & Biogas Farm Integration (Pro Exclusive)", description: "Off-grid solar pump sizing, slurry anaerobic digester methane capture, and dual-fuel generators.", type: "Pro Blueprint", category: "Operations", author: "SecureDish Pro Institute" }
+      { id: "r20", title: "21. Enterprise Agribusiness Financial Modeling (Pro Exclusive)", description: "Advanced Excel budget templates, cash flow projections, internal rate of return (IRR), and debt service ratios.", type: "Pro Template", category: "Agribusiness", author: "Ample Food Security Pro Institute" },
+      { id: "r21", title: "22. Commercial Swine Herd Breeding & Genetics (Pro Exclusive)", description: "Heterosis matrix, AI straw handling, sow parity management, and piglet mortality reduction blueprints.", type: "Pro Blueprint", category: "Livestock", author: "Ample Food Security Pro Institute" },
+      { id: "r22", title: "23. Satellite Remote Sensing for Crop Health (NDVI) (Pro Exclusive)", description: "GIS satellite image analysis, Sentinel-2 band ratios, and prescription fertilizer mapping guide.", type: "Pro Guide", category: "Technology", author: "Ample Food Security Pro Institute" },
+      { id: "r23", title: "24. Dairy Cattle Parlor Automation & Somatic Cell Counts (Pro Exclusive)", description: "Rotary parlor throughput optimization, mastitis early detection, and automated milk cooling systems.", type: "Pro Manual", category: "Livestock", author: "Ample Food Security Pro Institute" },
+      { id: "r24", title: "25. Climate Adaptation Sovereign Risk Insurance (Pro Exclusive)", description: "Parametric drought insurance policy structures and payout mechanisms for regional food reserve funds.", type: "Pro Paper", category: "Policy", author: "Ample Food Security Pro Institute" },
+      { id: "r25", title: "26. High-Tech Greenhouse Climate Controls (Pro Exclusive)", description: "Vapor pressure deficit (VPD) optimization, CO2 enrichment (1000ppm), and thermal curtain installation.", type: "Pro Guide", category: "Agriculture", author: "Ample Food Security Pro Institute" },
+      { id: "r26", title: "27. Permaculture Food Forest Guild Mapping (Pro Exclusive)", description: "7-layer canopy blueprints, nitrogen-fixing root systems, and perennial yield schedules.", type: "Pro Blueprint", category: "Agriculture", author: "Ample Food Security Pro Institute" },
+      { id: "r27", title: "28. Grain Silo Pest Fumigation & Moisture Safety (Pro Exclusive)", description: "Phosphine gas application, moisture monitoring (below 12.5%), and aflatoxin prevention standards.", type: "Pro Standard", category: "Safety", author: "Ample Food Security Pro Institute" },
+      { id: "r28", title: "29. Regional Food Logistics Optimization Models (Pro Exclusive)", description: "Linear programming algorithms for minimizing transportation fuel costs and truck turnaround times.", type: "Pro Paper", category: "Supply Chain", author: "Ample Food Security Pro Institute" },
+      { id: "r29", title: "30. Agroforestry Timber & Crop Intercropping (Pro Exclusive)", description: "Silvopasture layouts, acacia shade tree density, and soil carbon sequestration credit accounting.", type: "Pro Manual", category: "Climate", author: "Ample Food Security Pro Institute" },
+      { id: "r30", title: "31. Organic Fertilizer Composting & Biochar Blends (Pro Exclusive)", description: "Carbon-to-Nitrogen ratio (30:1) balancing, aerobic thermophilic turning, and biochar inoculation.", type: "Pro Guide", category: "Soil", author: "Ample Food Security Pro Institute" },
+      { id: "r31", title: "32. Agricultural Export Customs & Phytosanitary Certificates (Pro Exclusive)", description: "WTO SPS agreements, quarantine inspection checklists, and border post clearance procedures.", type: "Pro Guide", category: "Policy", author: "Ample Food Security Pro Institute" },
+      { id: "r32", title: "33. Sheep & Goat Feed Intake & Pasture Rotation (Pro Exclusive)", description: "Carrying capacity calculations (LSU), veld condition scoring, and camp resting cycles.", type: "Pro Manual", category: "Livestock", author: "Ample Food Security Pro Institute" },
+      { id: "r33", title: "34. Farm Worker Occupational Health & Safety Compliance (Pro Exclusive)", description: "OHSA audit checklists, PPE standards, pesticide handler medical screening, and emergency plans.", type: "Pro Toolkit", category: "Safety", author: "Ample Food Security Pro Institute" },
+      { id: "r34", title: "35. Renewable Solar PV & Biogas Farm Integration (Pro Exclusive)", description: "Off-grid solar pump sizing, slurry anaerobic digester methane capture, and dual-fuel generators.", type: "Pro Blueprint", category: "Operations", author: "Ample Food Security Pro Institute" }
     ]
   });
 });
@@ -7417,10 +7417,10 @@ app.post("/api/chat", async (req, res) => {
   if (!ai) {
     // If Gemini key is not set, provide an educational response
     const lastMessage = messages[messages.length - 1]?.content || "";
-    let reply = `SecureDish AI Advisor (${requestedLang}):\n\n`;
+    let reply = `Ample Food Security AI Advisor (${requestedLang}):\n\n`;
 
     if (lastMessage.toLowerCase().includes("risk assessment") || lastMessage.toLowerCase().includes("assessment")) {
-      reply = `Executive Risk Synthesis & Early Warning Report (SecureDish Intelligence - ${requestedLang}):
+      reply = `Executive Risk Synthesis & Early Warning Report (Ample Food Security Intelligence - ${requestedLang}):
 
 1. Global Supply Index:
 The overall aggregate food supply capacity stands at 82%. Core production in North America and Western Europe remains strong (87-91%), while East Africa exhibits severe stress at 52% capacity due to multi-season rainfall deficits.
@@ -7439,7 +7439,7 @@ The overall aggregate food supply capacity stands at 82%. Core production in Nor
     } else if (lastMessage.toLowerCase().includes("supply") || lastMessage.toLowerCase().includes("chain") || lastMessage.toLowerCase().includes("resilience")) {
       reply += "Food supply chain resilience relies heavily on cold chain logistics, multi-tier traceability, and supplier diversification. Implementing cold-storage facilities near regional transport hubs dramatically cuts spoilage losses.";
     } else {
-      reply += `SecureDish focuses on three main action paths: monitoring regional supply, assessing environmental/geopolitical risk alerts, and raising knowledge through our open courses. How can I assist you with sustainable crop management, trade bottlenecks, or climate adaptation strategies today?`;
+      reply += `Ample Food Security focuses on three main action paths: monitoring regional supply, assessing environmental/geopolitical risk alerts, and raising knowledge through our open courses. How can I assist you with sustainable crop management, trade bottlenecks, or climate adaptation strategies today?`;
     }
 
     return res.json({ text: reply });
@@ -7447,10 +7447,10 @@ The overall aggregate food supply capacity stands at 82%. Core production in Nor
 
   try {
     // Prepare the system instruction
-    const systemInstruction = `You are the SecureDish Voice-Driven Food Security & Sustainability Advisor. 
+    const systemInstruction = `You are the Ample Food Security Voice-Driven Sustainability Advisor. 
 You are an expert in agriculture, sustainable farming, climatology, supply chain logistics, and food equity.
 Your goal is to provide highly scientific, accurate, practical, and constructive advice.
-You have access to current SecureDish dashboard state:
+You have access to current Ample Food Security dashboard state:
 - Monitored region status shows high drought risk in East Africa (Index: 52%, Trend: Down), mild distress in South Asia (68%) and South America (74%).
 - Grains, vegetables, dairy, and proteins are monitored.
 - Active risks include drought in East Africa, port congestion in Southeast Asia, and fertilizer shortage in South America.
@@ -7500,7 +7500,7 @@ async function startServer() {
   }
 
   app.listen(PORT, "0.0.0.0", () => {
-    console.log(`[SecureDish Server] Running on http://localhost:${PORT}`);
+    console.log(`[Ample Food Security Server] Running on http://localhost:${PORT}`);
   });
 }
 

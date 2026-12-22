@@ -73,7 +73,7 @@ export default function Header({
       setCurrentUser({
         id: "usr-free-101",
         name: "Alex Rivera",
-        email: "freeuser@securedish.org",
+        email: "freeuser@amplefoodsecurity.org",
         role: "free",
         organization: "Smallholder Farmers Cooperative",
         joinedDate: "Jan 2026",

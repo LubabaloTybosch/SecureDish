@@ -141,7 +141,7 @@ export default function CoursesView({ userPlan, setUserPlan }: CoursesViewProps)
     return (
       <div className="flex min-h-[400px] flex-col items-center justify-center gap-4 text-charcoal">
         <RefreshCw className="h-8 w-8 animate-spin text-sage" />
-        <p className="text-sm font-medium animate-pulse">Loading SecureDish academy & plans...</p>
+        <p className="text-sm font-medium animate-pulse">Loading Ample Food Security academy & plans...</p>
       </div>
     );
   }
@@ -339,7 +339,7 @@ export default function CoursesView({ userPlan, setUserPlan }: CoursesViewProps)
           <div className="flex items-center gap-2 mb-2">
             <span className="inline-flex items-center gap-1 rounded-full bg-sage/10 px-3 py-0.5 text-xs font-bold text-sage">
               <Sparkles className="h-3.5 w-3.5" />
-              SecureDish Learning Portal
+              Ample Food Security Learning Portal
             </span>
             {userPlan === "pro" ? (
               <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-amber-500 to-yellow-600 px-3 py-0.5 text-xs font-bold text-white shadow-sm">
@@ -610,7 +610,7 @@ export default function CoursesView({ userPlan, setUserPlan }: CoursesViewProps)
               <p className="text-xs text-charcoal-light max-w-md mx-auto">
                 {modalCourseTarget ? (
                   <>
-                    <strong className="text-charcoal font-bold">{modalCourseTarget.title}</strong> is part of the SecureDish Pro Plan suite.
+                    <strong className="text-charcoal font-bold">{modalCourseTarget.title}</strong> is part of the Ample Food Security Pro Plan suite.
                   </>
                 ) : (
                   "Upgrade to gain unrestricted access to all 28 Pro Plan agricultural masterclasses."

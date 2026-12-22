@@ -51,7 +51,7 @@ export default function AuthModal({
   const demoFreeUser: UserProfile = {
     id: "usr-free-101",
     name: "Alex Rivera",
-    email: "freeuser@securedish.org",
+    email: "freeuser@amplefoodsecurity.org",
     role: "free",
     organization: "Smallholder Farmers Cooperative",
     joinedDate: new Date().toLocaleDateString("en-US", { month: "short", year: "numeric" }),
@@ -107,7 +107,7 @@ export default function AuthModal({
       name: registerName,
       email: registerEmail,
       role: registerPlan,
-      organization: registerOrg || "SecureDish Member",
+      organization: registerOrg || "Ample Food Security Member",
       joinedDate: new Date().toLocaleDateString("en-US", { month: "short", year: "numeric" }),
       avatar: registerName.split(" ").map((n) => n[0]).join("").toUpperCase().slice(0, 2) || "SD"
     };
@@ -139,7 +139,7 @@ export default function AuthModal({
             <ShieldCheck className="h-6 w-6 stroke-[2]" />
           </div>
           <h2 className="text-2xl font-extrabold tracking-tight text-charcoal font-display">
-            SecureDish Authentication
+            Ample Food Security Authentication
           </h2>
           <p className="text-xs text-charcoal-light max-w-xs mx-auto">
             Sign in to manage permissions, track course milestones, and access food security intelligence.

@@ -2157,7 +2157,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Advanced Excel budget templates, cash flow projections, internal rate of return (IRR), and debt service ratios.",
     "type": "Pro Template",
     "category": "Agribusiness",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r21",
@@ -2165,7 +2165,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Heterosis matrix, AI straw handling, sow parity management, and piglet mortality reduction blueprints.",
     "type": "Pro Blueprint",
     "category": "Livestock",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r22",
@@ -2173,7 +2173,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "GIS satellite image analysis, Sentinel-2 band ratios, and prescription fertilizer mapping guide.",
     "type": "Pro Guide",
     "category": "Technology",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r23",
@@ -2181,7 +2181,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Rotary parlor throughput optimization, mastitis early detection, and automated milk cooling systems.",
     "type": "Pro Manual",
     "category": "Livestock",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r24",
@@ -2189,7 +2189,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Parametric drought insurance policy structures and payout mechanisms for regional food reserve funds.",
     "type": "Pro Paper",
     "category": "Policy",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r25",
@@ -2197,7 +2197,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Vapor pressure deficit (VPD) optimization, CO2 enrichment (1000ppm), and thermal curtain installation.",
     "type": "Pro Guide",
     "category": "Agriculture",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r26",
@@ -2205,7 +2205,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "7-layer canopy blueprints, nitrogen-fixing root systems, and perennial yield schedules.",
     "type": "Pro Blueprint",
     "category": "Agriculture",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r27",
@@ -2213,7 +2213,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Phosphine gas application, moisture monitoring (below 12.5%), and aflatoxin prevention standards.",
     "type": "Pro Standard",
     "category": "Safety",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r28",
@@ -2221,7 +2221,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Linear programming algorithms for minimizing transportation fuel costs and truck turnaround times.",
     "type": "Pro Paper",
     "category": "Supply Chain",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r29",
@@ -2229,7 +2229,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Silvopasture layouts, acacia shade tree density, and soil carbon sequestration credit accounting.",
     "type": "Pro Manual",
     "category": "Climate",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r30",
@@ -2237,7 +2237,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Carbon-to-Nitrogen ratio (30:1) balancing, aerobic thermophilic turning, and biochar inoculation.",
     "type": "Pro Guide",
     "category": "Soil",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r31",
@@ -2245,7 +2245,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "WTO SPS agreements, quarantine inspection checklists, and border post clearance procedures.",
     "type": "Pro Guide",
     "category": "Policy",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r32",
@@ -2253,7 +2253,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Carrying capacity calculations (LSU), veld condition scoring, and camp resting cycles.",
     "type": "Pro Manual",
     "category": "Livestock",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r33",
@@ -2261,7 +2261,7 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "OHSA audit checklists, PPE standards, pesticide handler medical screening, and emergency plans.",
     "type": "Pro Toolkit",
     "category": "Safety",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   },
   {
     "id": "r34",
@@ -2269,6 +2269,6 @@ export const FALLBACK_RESOURCES: ResourceItem[] = [
     "description": "Off-grid solar pump sizing, slurry anaerobic digester methane capture, and dual-fuel generators.",
     "type": "Pro Blueprint",
     "category": "Operations",
-    "author": "SecureDish Pro Institute"
+    "author": "Ample Food Security Pro Institute"
   }
 ];

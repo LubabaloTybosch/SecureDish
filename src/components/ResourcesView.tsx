@@ -408,7 +408,7 @@ export default function ResourcesView({
 
             {/* Modal Footer */}
             <div className="bg-white px-6 py-4 border-t border-sand-dark flex items-center justify-between text-xs">
-              <span className="text-charcoal-light/50">SecureDish Authorized Copy</span>
+              <span className="text-charcoal-light/50">Ample Food Security Authorized Copy</span>
               <div className="flex gap-3">
                 <button
                   onClick={() => {
