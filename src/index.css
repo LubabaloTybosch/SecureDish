@@ -6,9 +6,20 @@
   --font-display: "Space Grotesk", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
   
-  --color-sage: #5f7a61;
-  --color-sage-light: #8fa890;
-  --color-sage-dark: #3e5240;
+  --color-sage: #027102;
+  --color-sage-light: #2b8f2b;
+  --color-sage-dark: #015301;
+  --color-emerald-50: #f0f9f0;
+  --color-emerald-100: #d9f0d9;
+  --color-emerald-200: #b3e1b3;
+  --color-emerald-300: #80cb80;
+  --color-emerald-400: #46ab46;
+  --color-emerald-500: #027102;
+  --color-emerald-600: #027102;
+  --color-emerald-700: #026302;
+  --color-emerald-800: #015001;
+  --color-emerald-900: #013d01;
+  --color-emerald-950: #012901;
   --color-charcoal: #1e2522;
   --color-charcoal-light: #3e4844;
   --color-sand: #fbfbf8;
@@ -32,7 +43,7 @@
 }
 
 .glass-card:hover {
-  border-color: rgba(95, 122, 97, 0.3);
+  border-color: rgba(2, 113, 2, 0.3);
   box-shadow: 0 10px 30px -15px rgba(30, 37, 34, 0.08);
 }
 

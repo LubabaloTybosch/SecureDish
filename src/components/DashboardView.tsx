@@ -369,8 +369,8 @@ ${alertsSummary}
               <AreaChart data={supplyData} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
                 <defs>
                   <linearGradient id="colorGrains" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#10b981" stopOpacity={0.2}/>
-                    <stop offset="95%" stopColor="#10b981" stopOpacity={0}/>
+                    <stop offset="5%" stopColor="#027102" stopOpacity={0.2}/>
+                    <stop offset="95%" stopColor="#027102" stopOpacity={0}/>
                   </linearGradient>
                   <linearGradient id="colorVegetables" x1="0" y1="0" x2="0" y2="1">
                     <stop offset="5%" stopColor="#f59e0b" stopOpacity={0.15}/>
@@ -385,7 +385,7 @@ ${alertsSummary}
                   labelStyle={{ fontWeight: "bold", color: "#1e2522" }}
                 />
                 <Legend iconType="circle" />
-                <Area type="monotone" dataKey="grains" name="Grains" stroke="#10b981" strokeWidth={2} fillOpacity={1} fill="url(#colorGrains)" />
+                <Area type="monotone" dataKey="grains" name="Grains" stroke="#027102" strokeWidth={2} fillOpacity={1} fill="url(#colorGrains)" />
                 <Area type="monotone" dataKey="vegetables" name="Vegetables" stroke="#f59e0b" strokeWidth={2} fillOpacity={1} fill="url(#colorVegetables)" />
                 <Area type="monotone" dataKey="dairy" name="Dairy" stroke="#3b82f6" strokeWidth={2} fill={""} fillOpacity={0} />
                 <Area type="monotone" dataKey="proteins" name="Proteins" stroke="#f43f5e" strokeWidth={2} fill={""} fillOpacity={0} />
