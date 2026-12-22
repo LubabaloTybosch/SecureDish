@@ -6,6 +6,7 @@ import DashboardView from "./components/DashboardView";
 import CoursesView from "./components/CoursesView";
 import ResourcesView from "./components/ResourcesView";
 import ChatView from "./components/ChatView";
+import BottomNav from "./components/BottomNav";
 import { Shield } from "lucide-react";
 
 export default function App() {
@@ -90,12 +91,17 @@ export default function App() {
     }
   };
 
+  const handleViewChange = (view: ActiveView) => {
+    setActiveView(view);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   const renderActiveView = () => {
     switch (activeView) {
       case "landing":
-        return <LandingView setActiveView={setActiveView} userPlan={userPlan} setUserPlan={handleSetUserPlan} />;
+        return <LandingView setActiveView={handleViewChange} userPlan={userPlan} setUserPlan={handleSetUserPlan} />;
       case "dashboard":
-        return <DashboardView setActiveView={setActiveView} />;
+        return <DashboardView setActiveView={handleViewChange} />;
       case "courses":
         return <CoursesView userPlan={userPlan} setUserPlan={handleSetUserPlan} />;
       case "resources":
@@ -103,16 +109,16 @@ export default function App() {
       case "chat":
         return <ChatView userPlan={userPlan} setUserPlan={handleSetUserPlan} currentUser={currentUser} />;
       default:
-        return <LandingView setActiveView={setActiveView} userPlan={userPlan} setUserPlan={handleSetUserPlan} />;
+        return <LandingView setActiveView={handleViewChange} userPlan={userPlan} setUserPlan={handleSetUserPlan} />;
     }
   };
 
   return (
-    <div id="securedish-root-container" className="flex min-h-screen flex-col bg-sand text-charcoal">
+    <div id="securedish-root-container" className="flex min-h-screen flex-col bg-sand text-charcoal pb-[calc(4rem+env(safe-area-inset-bottom))] lg:pb-0">
       {/* Navigation Header with Auth Controls */}
       <Header
         activeView={activeView}
-        setActiveView={setActiveView}
+        setActiveView={handleViewChange}
         userPlan={userPlan}
         setUserPlan={handleSetUserPlan}
         currentUser={currentUser}
@@ -143,6 +149,13 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Mobile & Tablet Fixed Bottom Menu Tabs */}
+      <BottomNav
+        activeView={activeView}
+        setActiveView={handleViewChange}
+        userPlan={userPlan}
+      />
     </div>
   );
 }

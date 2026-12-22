@@ -52,8 +52,8 @@ export default function LandingView({ setActiveView, userPlan, setUserPlan }: La
   return (
     <div className="relative isolate overflow-hidden bg-sand">
       {/* Decorative ambient background curves */}
-      <div className="absolute top-0 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-sage/5 blur-3xl" />
-      <div className="absolute bottom-10 left-10 -z-10 h-[400px] w-[400px] rounded-full bg-sage-light/5 blur-3xl" />
+      <div className="absolute top-0 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-sage/5 blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 left-0 -z-10 h-[400px] w-[400px] rounded-full bg-sage-light/5 blur-3xl pointer-events-none" />
 
       <div className="mx-auto max-w-7xl px-4 pt-16 pb-24 sm:px-6 lg:px-8">
         <motion.div
@@ -62,19 +62,19 @@ export default function LandingView({ setActiveView, userPlan, setUserPlan }: La
           animate="visible"
           className="flex flex-col items-center text-center"
         >
-          {/* Badge */}
+          {/* Mission Badge */}
           <motion.div
             variants={itemVariants}
-            className="inline-flex items-center gap-1.5 rounded-full bg-sage/10 px-4 py-1.5 text-sm font-semibold text-sage-dark"
+            className="inline-flex items-center gap-2 rounded-full bg-sage/10 px-4 py-1.5 text-sm font-semibold text-sage-dark"
           >
             <Shield className="h-4 w-4" />
-            Open-Access Food Security Intelligence
+            <span>Open-Access Food Security Intelligence</span>
           </motion.div>
 
           {/* Hero Heading */}
           <motion.h1
             variants={itemVariants}
-            className="mt-8 font-display text-4xl font-extrabold tracking-tight text-charcoal sm:text-5xl md:text-6xl max-w-3xl leading-[1.1]"
+            className="mt-8 font-display text-4xl font-bold tracking-tight text-charcoal sm:text-6xl max-w-3xl leading-[1.1]"
           >
             Secure the Future <br />
             <span className="text-sage">of Our Food</span>
@@ -83,7 +83,7 @@ export default function LandingView({ setActiveView, userPlan, setUserPlan }: La
           {/* Hero Subtitle */}
           <motion.p
             variants={itemVariants}
-            className="mt-6 max-w-2xl text-lg leading-relaxed text-charcoal-light"
+            className="mt-6 max-w-xl text-lg leading-relaxed text-charcoal-light"
           >
             Monitor global food supply levels, track emerging risks, and build resilience through free expert-led courses — all in one integrated platform.
           </motion.p>
@@ -96,17 +96,18 @@ export default function LandingView({ setActiveView, userPlan, setUserPlan }: La
             <button
               id="hero-dashboard-btn"
               onClick={() => setActiveView("dashboard")}
-              className="group inline-flex items-center gap-2 rounded-xl bg-sage px-6 py-3.5 text-base font-semibold text-white shadow-md shadow-sage/10 transition-all hover:bg-sage-dark hover:scale-[1.02] focus:outline-none"
+              className="group inline-flex items-center gap-2 rounded-xl bg-sage px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-sage-dark hover:scale-[1.02] focus:outline-none"
             >
-              Enter Dashboard
-              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
+              <span>Enter Dashboard</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </button>
             <button
               id="hero-courses-btn"
               onClick={() => setActiveView("courses")}
-              className="inline-flex items-center gap-2 rounded-xl border border-sage/20 bg-white/50 px-6 py-3.5 text-base font-semibold text-charcoal backdrop-blur-sm transition-all hover:border-sage/40 hover:bg-white/80 hover:scale-[1.02] focus:outline-none"
+              className="inline-flex items-center gap-2 rounded-xl border border-sage/20 bg-white/50 px-7 py-3.5 text-sm font-semibold text-charcoal backdrop-blur-sm transition-all hover:border-sage/40 hover:bg-white hover:scale-[1.02] focus:outline-none"
             >
-              Browse Courses
+              <BookOpen className="h-4 w-4 text-sage" />
+              <span>Browse Courses</span>
             </button>
           </motion.div>
 
@@ -123,10 +124,10 @@ export default function LandingView({ setActiveView, userPlan, setUserPlan }: La
                     key={idx}
                     className="glass-card rounded-2xl p-8 text-left kinetic-lift"
                   >
-                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-sage/10 text-sage mb-6">
-                      <Icon className="h-6 w-6 stroke-[2]" />
+                    <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-sage/10 text-sage">
+                      <Icon className="h-6 w-6 stroke-[1.75]" />
                     </div>
-                    <h3 className="text-lg font-bold text-charcoal mb-3">
+                    <h3 className="text-lg font-bold text-charcoal mb-2 font-display">
                       {card.title}
                     </h3>
                     <p className="text-charcoal-light text-sm leading-relaxed">
