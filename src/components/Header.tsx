@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { ActiveView, UserPlan, UserProfile } from "../types";
 import {
-  Shield,
   Landmark,
   GraduationCap,
   Library,
@@ -90,18 +89,20 @@ export default function Header({
           {/* Logo */}
           <button
             id="nav-logo-btn"
+            aria-label="Ample Food Security — Home"
             onClick={() => {
               setActiveView("landing");
               setUserDropdownOpen(false);
             }}
-            className="flex items-center gap-2.5 transition-opacity hover:opacity-90 shrink-0"
+            className="flex items-center transition-opacity hover:opacity-90 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage rounded-lg"
           >
-            <div className="flex h-9 w-9 lg:h-10 lg:w-10 items-center justify-center rounded-xl bg-sage/10 text-sage">
-              <Shield className="h-5 w-5 lg:h-5.5 lg:w-5.5 stroke-[2]" />
-            </div>
-            <span className="font-display text-lg lg:text-xl font-bold tracking-tight text-charcoal whitespace-nowrap">
-              Secure<span className="text-sage">Dish</span>
-            </span>
+            <img
+              src="/assets/aistudio/ample_header_logo_161x50_54c4e283.png"
+              alt="Ample Food Security"
+              width={161}
+              height={50}
+              className="h-9 lg:h-11 w-auto object-contain"
+            />
           </button>
 
           {/* Desktop Primary Navigation (lg+ only; mobile & tablet use BottomNav) */}
